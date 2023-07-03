@@ -11,28 +11,33 @@ For each example, the following details will be shared:
 - Screenshot of example
 - Variables used from Turbonomic's Action DTO
 - User Variables you must supply
-- Link to JSON payload to add webhook to your Turbonomic instance
+- Link to JSON Workflow DTO to add webhook to your Turbonomic instance
 - Link to unescaped JSON for Slack Block Kit Builder in case you want to modify the template to your liking
 
-Each example has been written for a specific Action. Please note the `platform` (On-Prem, Cloud, Container, etc), `entity` (VM, DB, Workload Controller, etc), and `action` (Move, Resize, etc) when implementing the webhooks. Webhooks may fail if implemented on the incorrect platform, entity, or action as certain Action DTO variables only exist for specific entities. 
+Each example has been written for a specific Action. Please note the `platform` (On-Prem, Cloud, Container, etc), `entity` (VM, DB, Workload Controller, etc), and `action` (Move, Resize, etc) when implementing the webhooks. Webhooks may fail if implemented on the incorrect platform, entity, or action as certain Action DTO variables only exist for specific types of actions. 
 
 ## On-Prem VM Move 
+This Workflow DTO was written to accommodate `On-Prem` > `VM` > `Move` actions. It could work for other actions as long as the action DTO has the same variables.
+
 ![image](https://github.com/turbonomic/orchestration/assets/30292381/68408a81-3d0c-4e81-adc1-14e2cc6f0b45)
 
-### Variables
-This Workflow DTO was written to accommodate `On-Prem` > `VM` > `Move` actions. It could work for other actions as long as the action DTO has the following variables:
-- `$action.target.className`
-- `$action.actionType`
-- `$action.actionState` (using IF/ELSEIF/ELSE statement to evaluate if action is `SUCCEEDED`, `READY`, `IN_PROGRESS`, `FAILED`)
-- `$action.actionMode`
-- `$action.userName`
-- `$action.updateTime`
-- `$action.target.displayName`
-- `$action.currentEntity.displayName`
-- `$action.newEntity.displayName`
-- `$action.risk.subCategory`
-- `$action.risk.description`
-- `$action.target.uuid`
+- Action DTO Variables
+  - `$action.target.className`
+  - `$action.actionType`
+  - `$action.actionState` (using IF/ELSEIF/ELSE statement to evaluate if action is `SUCCEEDED`, `READY`, `IN_PROGRESS`, `FAILED`)
+  - `$action.actionMode`
+  - `$action.userName`
+  - `$action.updateTime`
+  - `$action.target.displayName`
+  - `$action.currentEntity.displayName`
+  - `$action.newEntity.displayName`
+  - `$action.risk.subCategory`
+  - `$action.risk.description`
+  - `$action.target.uuid`
 
-**Add your Slack Webhook URL where it says <YOUR SLACK WEBHOOK URL>
-**Add your Turbo URL where it says <YOUR_TURBO_URL>
+- User Variables:
+  - Add your Slack Webhook URL where it says `<YOUR SLACK WEBHOOK URL>`
+  - Add your Turbo URL where it says `<YOUR_TURBO_URL>`
+
+- Workflow DTO: URL HERE
+- Slack Block Builder JSON: URL HERE
