@@ -1,4 +1,4 @@
-# Pre-Requisites
+# Prerequisites
 Create a Slack App and enable Incoming Webhooks: https://api.slack.com/messaging/webhooks
 
 # Tips & Tricks
