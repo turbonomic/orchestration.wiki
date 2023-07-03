@@ -34,5 +34,5 @@ Please reference the official documentation to understand how Turbonomic leverag
 
 # Examples
 These webhook examples have been built and maintained by the Turbonomic field organization. Use of these webhooks is *unsupported*.
-- [Slack](https://github.com/turbonomic/orchestration/wiki/Webhook-Examples---Slack)
+- [Slack](https://github.com/turbonomic/orchestration/wiki/Webhook-Examples-Slack)
 - Teams
