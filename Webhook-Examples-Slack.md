@@ -16,7 +16,7 @@ For each example, the following details will be shared:
 
 Each example has been written for a specific Action. Please note the `platform` (On-Prem, Cloud, Container, etc), `entity` (VM, DB, Workload Controller, etc), and `action` (Move, Resize, etc) when implementing the webhooks. Webhooks may fail if implemented on the incorrect platform, entity, or action as certain Action DTO variables only exist for specific types of actions. 
 
-## On-Prem VM Move 
+## On-Prem VM Move
 This Workflow DTO was written to accommodate `On-Prem` > `VM` > `Move` actions. It could work for other actions as long as the action DTO has the same variables.
 
 ![image](https://github.com/turbonomic/orchestration/assets/30292381/68408a81-3d0c-4e81-adc1-14e2cc6f0b45)
@@ -43,4 +43,29 @@ This Workflow DTO was written to accommodate `On-Prem` > `VM` > `Move` actions. 
 
 - Slack Block Builder JSON: [On-Prem VM Move](https://github.com/turbonomic/orchestration/blob/main/webhooks/slack/block-kit-builder-onprem-vm-move.json)
 
+## On-Prem VM Resize
+This Workflow DTO was written to accommodate `On-Prem` > `VM` > `Resize` actions. It could work for other actions as long as the action DTO has the same variables.
+
+<img src="https://github.com/turbonomic/orchestration/assets/30292381/fdc239b8-604a-4348-8fff-6d586cfe2005" width="630">
+
+- Action DTO Variables
+  - `$action.target.className`
+  - `$action.actionType`
+  - `$action.actionState` (using IF/ELSEIF/ELSE statement to evaluate if action is `SUCCEEDED`, `READY`, `IN_PROGRESS`, `FAILED`)
+  - `$action.actionMode`
+  - `$action.userName`
+  - `$action.updateTime`
+  - `$action.target.displayName`
+  - `$action.details`
+  - `$action.risk.subCategory`
+  - `$action.risk.reasonCommodities` (then using a #foreach loop, iterate through each commodity, `$resizeRisk`)
+  - `$action.target.uuid`
+
+- User Variables:
+  - Add your Slack Webhook URL where it says `<YOUR SLACK WEBHOOK URL>`
+  - Add your Turbo URL where it says `<YOUR_TURBO_URL>`
+
+- Workflow DTO: [On-Prem VM Resize](https://github.com/turbonomic/orchestration/blob/main/webhooks/slack/slack-onprem-vm-resize.json)
+
+- Slack Block Builder JSON: [On-Prem VM Resize](https://github.com/turbonomic/orchestration/blob/main/webhooks/slack/block-kit-builder-onprem-vm-resize.json)
 
