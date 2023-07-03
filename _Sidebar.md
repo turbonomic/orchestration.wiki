@@ -1,6 +1,6 @@
 [Turbonomic Orchestration Wiki](https://github.com/turbonomic/orchestration/wiki)
 
-<details>
+<details open>
 <summary>Webhooks</summary>
   
 1. [Overview](https://github.com/turbonomic/orchestration/wiki/Webhooks#overview)
@@ -9,7 +9,7 @@
 
 </details>
 
-<details>
+<details open>
 <summary>Slack</summary>
 
 1. [Slack Overview](https://github.com/turbonomic/orchestration/wiki/Webhook-Examples---Slack)
@@ -20,7 +20,7 @@
 
 </details>
 
-<details>
+<details open>
 <summary>Telegram</summary>
 
 1. [Telegram Overview](https://github.com/turbonomic/orchestration/wiki/Webhook-Examples---Telegram)
