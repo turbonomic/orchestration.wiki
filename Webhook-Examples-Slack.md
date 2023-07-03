@@ -94,3 +94,7 @@ This Workflow DTO was written to accommodate `On-Prem` > `VM` > `Resize` actions
   - Add your Slack Webhook URL where it says `<YOUR SLACK WEBHOOK URL>`
   - Add your tag key where it says `<YOUR TAG KEY>`
   - Add your Turbo URL where it says `<YOUR_TURBO_URL>`
+
+- Workflow DTO: [On-Prem VM Resize with Tags](https://github.com/turbonomic/orchestration/blob/main/webhooks/slack/slack-onprem-vm-resize-with-tags.json)
+
+- Slack Block Builder JSON: [On-Prem VM Resize](https://github.com/turbonomic/orchestration/blob/main/webhooks/slack/block-kit-builder-onprem-vm-resize-with-tags.json)
