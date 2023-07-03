@@ -1,8 +1,31 @@
 [Turbonomic Orchestration Wiki](https://github.com/turbonomic/orchestration/wiki)
 
-# Action Scripts
-# [Webhooks](https://github.com/turbonomic/orchestration/wiki/Webhooks)
-## [Overview](https://github.com/turbonomic/orchestration/wiki/Webhooks#overview)
-## [Tips & Tricks](https://github.com/turbonomic/orchestration/wiki/Webhooks#tips--tricks)
-## [Examples](https://github.com/turbonomic/orchestration/wiki/Webhooks#tips--tricks)
-### [Slack](https://github.com/turbonomic/orchestration/wiki/Webhook-Examples---Slack)
+<details>
+<summary>Webhooks</summary>
+  
+1. [Overview](https://github.com/turbonomic/orchestration/wiki/Webhooks#overview)
+2. [Tips & Tricks](https://github.com/turbonomic/orchestration/wiki/Webhooks#tips--tricks)
+3. [Examples](https://github.com/turbonomic/orchestration/wiki/Webhooks#tips--tricks)
+
+</details>
+
+<details>
+<summary>Slack</summary>
+
+1. [Slack Overview](https://github.com/turbonomic/orchestration/wiki/Webhook-Examples---Slack)
+2. [Prerequisites](https://github.com/turbonomic/orchestration/wiki/Webhook-Examples---Slack#pre-requisites)
+3. [Tips & Tricks](https://github.com/turbonomic/orchestration/wiki/Webhook-Examples---Slack#tips--tricks)
+4. [Examples](https://github.com/turbonomic/orchestration/wiki/Webhook-Examples---Slack#examples)
+   - [On-Prem VM Move](https://github.com/turbonomic/orchestration/wiki/Webhook-Examples---Slack#on-prem-vm-move)
+
+</details>
+
+<details>
+<summary>Telegram</summary>
+
+1. [Telegram Overview](https://github.com/turbonomic/orchestration/wiki/Webhook-Examples---Telegram)
+2. [Tips & Tricks](https://github.com/turbonomic/orchestration/wiki/Webhook-Examples---Telegram#tips--tricks)
+3. [Examples](https://github.com/turbonomic/orchestration/wiki/Webhook-Examples---Telegram#tips--tricks)
+   - [All Actions](https://github.com/turbonomic/orchestration/wiki/Webhook-Examples---Telegram#all-actions)
+
+</details>
