@@ -69,3 +69,28 @@ This Workflow DTO was written to accommodate `On-Prem` > `VM` > `Resize` actions
 
 - Slack Block Builder JSON: [On-Prem VM Resize](https://github.com/turbonomic/orchestration/blob/main/webhooks/slack/block-kit-builder-onprem-vm-resize.json)
 
+## On-Prem VM Resize with Tags
+This Workflow DTO was written to accommodate `On-Prem` > `VM` > `Resize` actions that have a particular tag. It could work for other actions as long as the action DTO has the same variables.
+
+<img src="https://github.com/turbonomic/orchestration/assets/30292381/6eb24f8a-1991-45a5-8bbf-ac927a5a2045" width="630">
+
+- Action DTO Variables
+  - `$action.target.className`
+  - `$action.actionType`
+  - `$action.actionState` (using IF/ELSEIF/ELSE statement to evaluate if action is `SUCCEEDED`, `READY`, `IN_PROGRESS`, `FAILED`)
+  - `$action.actionMode`
+  - `$action.userName`
+  - `$action.updateTime`
+  - `$action.target.displayName`
+  - `$action.details`
+  - `$action.risk.subCategory`
+  - `$action.risk.reasonCommodities` (then using a #foreach loop, iterate through each commodity, `$resizeRisk`)
+  - `$action.target.uuid`
+  - `$action.target.tags["<YOUR TAG KEY>"][0]`
+    - For example, if your tag was “Owner Email”, then the variable to use would be `$action.target.tags["Owner Email"][0]` AND when you add to the template, be sure to also escape the quotes. So the final variable would look like `$action.target.tags[\"Owner Email\"][0]`
+    - If your VM is missing the “Owner Email” tag then this webhook will fail to generate.
+
+- User Variables:
+  - Add your Slack Webhook URL where it says `<YOUR SLACK WEBHOOK URL>`
+  - Add your tag key where it says `<YOUR TAG KEY>`
+  - Add your Turbo URL where it says `<YOUR_TURBO_URL>`
