@@ -17,6 +17,7 @@
 3. [Tips & Tricks](https://github.com/turbonomic/orchestration/wiki/Webhook-Examples-Slack#tips--tricks)
 4. [Examples](https://github.com/turbonomic/orchestration/wiki/Webhook-Examples-Slack#examples)
    - [On-Prem VM Move](https://github.com/turbonomic/orchestration/wiki/Webhook-Examples-Slack#on-prem-vm-move)
+   - [On-Prem VM Resize](https://github.com/turbonomic/orchestration/wiki/Webhook-Examples-Slack#on-prem-vm-resize)
 
 </details>
 
