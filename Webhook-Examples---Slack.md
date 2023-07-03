@@ -39,7 +39,8 @@ This Workflow DTO was written to accommodate `On-Prem` > `VM` > `Move` actions. 
   - Add your Slack Webhook URL where it says `<YOUR SLACK WEBHOOK URL>`
   - Add your Turbo URL where it says `<YOUR_TURBO_URL>`
 
-- Workflow DTO: On-Prem VM Move (LINK TO MAIN BRANCH JSON)
-- Slack Block Builder JSON: On-Prem VM Move (LINK TO MAIN BRANCH JSON)
+- Workflow DTO: [On-Prem VM Move](https://github.com/turbonomic/orchestration/blob/main/webhooks/slack/slack-onprem-vm-move.json)
+
+- Slack Block Builder JSON: [On-Prem VM Move](https://github.com/turbonomic/orchestration/blob/main/webhooks/slack/block-kit-builder-onprem-vm-move.json)
 
 
