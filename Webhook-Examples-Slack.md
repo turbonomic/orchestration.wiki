@@ -1,5 +1,8 @@
 # Prerequisites
-Create a Slack App and enable Incoming Webhooks: https://api.slack.com/messaging/webhooks
+- Create a Slack App and enable Incoming Webhooks: https://api.slack.com/messaging/webhooks
+- Emoji: All of the messaging examples contain reference to Slack emoji ⚖️ 🛑 🏃‍♂️. Most are standard, but some might not be so you many see some emoji fail to load. Feel free to remove/edit the emoji references in the webhook DTO. There is reference to a Turbonomic emoji `:turbonomic:` which you can add to your Slack if you'd like.
+  - [How to Add Custom Emoji to Slack](https://slack.com/help/articles/206870177-Add-custom-emoji-and-aliases-to-your-workspace)
+  - [Turbonomic Emoji PNG](https://github.com/turbonomic/orchestration/blob/main/webhooks/slack/emoji-turbonomic.png)
 
 # Tips & Tricks
 To create nicely formatted Slack messages, the following links may be helpful:
