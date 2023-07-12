@@ -159,3 +159,30 @@ This Workflow DTO was written to accommodate container pod move actions. It coul
 - Workflow DTO: [Container Pod Move](https://github.com/turbonomic/orchestration/blob/main/webhooks/slack/slack-container-pod-move.json)
 
 - Slack Block Builder JSON: [Container Pod Move](https://github.com/turbonomic/orchestration/blob/main/webhooks/slack/block-kit-builder-container-pod-move.json)
+
+## Container VM Provision & Suspend
+This Workflow DTO was written to accommodate VM/node provision and suspend actions. It could work for other actions as long as the action DTO has the same variables.
+
+<img src="https://github.com/turbonomic/orchestration/assets/30292381/237f1b1b-f1e6-4841-9d5e-b9a9ce9b0847" width="630">
+
+- Action DTO Variables
+  - `$action.target.className`
+  - `$action.actionType`
+  - `$action.actionState` (using IF/ELSEIF/ELSE statement to evaluate if action is SUCCEEDED, READY, IN_PROGRESS, FAILED)
+  - `$action.actionMode`
+  - `$action.userName`
+  - `$!action.updateTime`
+  - `$action.target.displayName`
+  - `$action.details`
+  - `$action.target.aspects.containerPlatformContextAspect.containerPlatformCluster`
+  - `$action.risk.subCategory`
+  - `$action.risk.description`
+  - `$action.target.uuid`
+
+- User Variables:
+  - Add your Slack Webhook URL where it says `<YOUR SLACK WEBHOOK URL>`
+  - Add your Turbo URL where it says `<YOUR_TURBO_URL>`
+
+- Workflow DTO: [Container VM Provision & Suspend](https://github.com/turbonomic/orchestration/blob/main/webhooks/slack/slack-container-vm-provision-suspend.json)
+
+- Slack Block Builder JSON: [Container VM Provision & Suspend](https://github.com/turbonomic/orchestration/blob/main/webhooks/slack/block-kit-builder-conatiner-vm-provision_suspend.json)
