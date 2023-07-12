@@ -186,3 +186,32 @@ This Workflow DTO was written to accommodate VM/node provision and suspend actio
 - Workflow DTO: [Container VM Provision & Suspend](https://github.com/turbonomic/orchestration/blob/main/webhooks/slack/slack-container-vm-provision-suspend.json)
 
 - Slack Block Builder JSON: [Container VM Provision & Suspend](https://github.com/turbonomic/orchestration/blob/main/webhooks/slack/block-kit-builder-conatiner-vm-provision_suspend.json)
+
+## Cloud VM & Volume Scale
+This Workflow DTO was written to accommodate cloud VM and cloud volume scale actions. It could work for other actions as long as the action DTO has the same variables.
+
+<img src="https://github.com/turbonomic/orchestration/assets/30292381/7282ffc2-7820-4a1a-af4b-f0a2e0eb1a49" width="630">
+
+- Action DTO Variables
+  - `$action.target.className`
+  - `$action.actionType`
+  - `$action.actionState` (using IF/ELSEIF/ELSE statement to evaluate if action is SUCCEEDED, READY, IN_PROGRESS, FAILED)
+  - `$action.actionMode`
+  - `$action.userName`
+  - `$action.updateTime`
+  - `$action.target.displayName`
+  - `$action.details`
+  - `$action.risk.subCategory`
+  - `$action.risk.description`
+  - `$action.currentEntity.discoveredBy.displayName`
+  - `$action.currentLocation.displayName`
+  - `$action.stats[0].value`
+  - `$action.target.uuid`
+
+- User Variables:
+  - Add your Slack Webhook URL where it says `<YOUR SLACK WEBHOOK URL>`
+  - Add your Turbo URL where it says `<YOUR_TURBO_URL>`
+
+- Workflow DTO: [Cloud VM & Volume Scale](https://github.com/turbonomic/orchestration/blob/main/webhooks/slack/slack-cloud-vm_volume-scale.json)
+
+- Slack Block Builder JSON: [Cloud VM & Volume Scale](https://github.com/turbonomic/orchestration/blob/main/webhooks/slack/block-kit-builder-cloud-vm_volume-scale.json)
