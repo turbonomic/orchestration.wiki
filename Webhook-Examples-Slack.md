@@ -97,4 +97,65 @@ This Workflow DTO was written to accommodate `On-Prem` > `VM` > `Resize` actions
 
 - Workflow DTO: [On-Prem VM Resize with Tags](https://github.com/turbonomic/orchestration/blob/main/webhooks/slack/slack-onprem-vm-resize-with-tags.json)
 
-- Slack Block Builder JSON: [On-Prem VM Resize](https://github.com/turbonomic/orchestration/blob/main/webhooks/slack/block-kit-builder-onprem-vm-resize-with-tags.json)
+- Slack Block Builder JSON: [On-Prem VM Resize with Tags](https://github.com/turbonomic/orchestration/blob/main/webhooks/slack/block-kit-builder-onprem-vm-resize-with-tags.json)
+
+## Container Workload Controller Resize
+This Workflow DTO was written to accommodate container resize actions - including compoundActions when more than one resource is being changed in a single action. It could work for other actions as long as the action DTO has the same variables.
+
+<img src="https://github.com/turbonomic/orchestration/assets/30292381/6cfd81b4-be7c-44c4-811a-7b754eb7f3f0" width="630">
+
+- Action DTO Variables
+  - `$action.target.className`
+  - `$action.actionType`
+  - `$action.actionState` (using IF/ELSEIF/ELSE statement to evaluate if action is SUCCEEDED, READY, IN_PROGRESS, FAILED)
+  - `$action.actionMode`
+  - `$action.userName`
+  - `$action.updateTime`
+  - `$action.target.displayName`
+  - `$action.target.aspects.containerPlatformContextAspect.namespace`
+  - `$action.target.aspects.containerPlatformContextAspect.containerPlatformCluster`
+  - `$action.details`
+  - `$action.risk.description`
+  - `$action.risk.subCategory`
+  - `$action.compoundActions` (then using a #foreach loop, $containerAction)
+    - `$containerAction.target.displayName`
+    - `$containerAction.risk.reasonCommodities` (then using a #foreach loop, iterate through each commodity, $resizeRisk)
+    - `$containerAction.currentValue`
+    - `$containerAction.newValue`
+    - `$containerAction.valueUnits`
+
+- User Variables:
+  - Add your Slack Webhook URL where it says `<YOUR SLACK WEBHOOK URL>`
+  - Add your Turbo URL where it says `<YOUR_TURBO_URL>`
+
+- Workflow DTO: [Container Workload Controller Resize](https://github.com/turbonomic/orchestration/blob/main/webhooks/slack/slack-container-workloadcontroller-resize.json)
+
+- Slack Block Builder JSON: [Container Workload Controller Resize](https://github.com/turbonomic/orchestration/blob/main/webhooks/slack/block-kit-builder-container-workloadcontroller-resize.json)
+
+## Container Pod Move
+This Workflow DTO was written to accommodate container pod move actions. It could work for other actions as long as the action DTO has the same variables.
+
+<img src="https://github.com/turbonomic/orchestration/assets/30292381/98c5ab8c-a661-4def-b398-0533377067c0" width="630">
+
+- Action DTO Variables
+  - `$action.target.className`
+  - `$action.actionType`
+  - `$action.actionState` (using IF/ELSEIF/ELSE statement to evaluate if action is SUCCEEDED, READY, IN_PROGRESS, FAILED)
+  - `$action.actionMode`
+  - `$action.userName`
+  - `$!action.updateTime`
+  - `$action.target.displayName`
+  - `$action.currentEntity.displayName`
+  - `$action.newEntity.displayName`
+  - `$action.target.discoveredBy.displayName`
+  - `$action.risk.subCategory`
+  - `$action.risk.description`
+  - `$action.target.uuid`
+
+- User Variables:
+  - Add your Slack Webhook URL where it says `<YOUR SLACK WEBHOOK URL>`
+  - Add your Turbo URL where it says `<YOUR_TURBO_URL>`
+
+- Workflow DTO: [Container Pod Move](https://github.com/turbonomic/orchestration/blob/main/webhooks/slack/slack-container-pod-move.json)
+
+- Slack Block Builder JSON: [Container Pod Move](https://github.com/turbonomic/orchestration/blob/main/webhooks/slack/block-kit-builder-container-pod-move.json)
