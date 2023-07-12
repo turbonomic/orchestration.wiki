@@ -215,3 +215,35 @@ This Workflow DTO was written to accommodate cloud VM and cloud volume scale act
 - Workflow DTO: [Cloud VM & Volume Scale](https://github.com/turbonomic/orchestration/blob/main/webhooks/slack/slack-cloud-vm_volume-scale.json)
 
 - Slack Block Builder JSON: [Cloud VM & Volume Scale](https://github.com/turbonomic/orchestration/blob/main/webhooks/slack/block-kit-builder-cloud-vm_volume-scale.json)
+
+## Cloud Volume Delete
+This Workflow DTO was written to accommodate cloud volume delete actions. It could work for other actions as long as the action DTO has the same variables.
+
+<img src="https://github.com/turbonomic/orchestration/assets/30292381/c2dfb036-03f8-45bb-a3b4-bba270451148" width="630">
+
+
+- Action DTO Variables
+  - `$action.target.className`
+  - `$action.actionType`
+  - `$action.actionState` (using IF/ELSEIF/ELSE statement to evaluate if action is SUCCEEDED, READY, IN_PROGRESS, FAILED)
+  - `$action.actionMode`
+  - `$action.userName`
+  - `$action.updateTime`
+  - `$action.target.displayName`
+  - `$action.virtualDisks[0].attachmentState`
+  - `$action.virtualDisks[0].tier`
+  - `$action.virtualDisks[0].numDaysUnattached`
+  - `$action.risk.subCategory`
+  - `$action.risk.description`
+  - `$action.currentEntity.discoveredBy.displayName`
+  - `$action.currentLocation.displayName`
+  - `$action.stats[0].value`
+  - `$action.target.uuid`
+
+- User Variables:
+  - Add your Slack Webhook URL where it says `<YOUR SLACK WEBHOOK URL>`
+  - Add your Turbo URL where it says `<YOUR_TURBO_URL>`
+
+- Workflow DTO: [Cloud Volume Delete](https://github.com/turbonomic/orchestration/blob/main/webhooks/slack/slack-cloud-volume-delete.json)
+
+- Slack Block Builder JSON: [Cloud Volume Delete](https://github.com/turbonomic/orchestration/blob/main/webhooks/slack/block-kit-builder-cloud-volume-delete.json)
