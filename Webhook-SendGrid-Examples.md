@@ -42,4 +42,3 @@ IMAGE HERE
 
 - Workflow DTO: [On-Prem VM Resize](https://github.com/turbonomic/orchestration/blob/main/webhooks/sendgrid/sendgrid-onprem-vm-resize.json)
 - Unescaped Template: [On-Prem VM Resize](https://github.com/turbonomic/orchestration/blob/main/webhooks/sendgrid/unescaped-template-sendgrid-onprem-vm-resize.json)
-
