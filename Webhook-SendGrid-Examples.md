@@ -31,7 +31,7 @@ IMAGE HERE
   - `$action.risk.reasonCommodities` (then using a #foreach loop, iterate through each commodity, `$resizeRisk`)
 
 - User Variables:
-  - `<FROM_EMAIL_ADDRESS>` - The email address the recipient will see the email was sent from. (Be sure to setup `Sender Authentication` in your SendGrid account.)
+  - `<FROM_EMAIL_ADDRESS>` - The email address the recipient will see the email was sent from. (Be sure to setup Sender Authentication in your SendGrid account.)
   - `<REPLY_TO_EMAIL_ADDRESS>` - The email address the recipient will see when replying to the email.
   - `<REPLY_TO_NAME>` - The name the recipient will see when replying to the email.
   - `<TO_EMAIL_ADDRESS>` - The email address of the recipient.
