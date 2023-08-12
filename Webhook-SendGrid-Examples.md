@@ -32,13 +32,13 @@ IMAGE HERE
 
 - User Variables:
   - <FROM_EMAIL_ADDRESS> - The email address the recipient will see the email was sent from. (Be sure to setup `Sender Authentication` in your SendGrid account.)
-  - <REPLY_TO_EMAIL_ADDRESS> - The email address the recipient will see when replying to the email.
-  - <REPLY_TO_NAME> - The name the recipient will see when replying to the email.
-  - <TO_EMAIL_ADDRESS> - The email address of the recipient.
-  - <CC_EMAIL_ADDRESS> - (Optional) The email for CC recipient.
-  - <CC_NAME> - (Optional) The name for CC recipeint.
-  - <SENDGRID_DYNAMIC_TEMPLATE_ID> - Your Dynamic Template ID from SendGrid.
-  - <YOUR_SENDGRID_API_KEY> - Your SendGrid API Key
+  - `<REPLY_TO_EMAIL_ADDRESS>` - The email address the recipient will see when replying to the email.
+  - `<REPLY_TO_NAME>` - The name the recipient will see when replying to the email.
+  - `<TO_EMAIL_ADDRESS>` - The email address of the recipient.
+  - `<CC_EMAIL_ADDRESS>` - (Optional) The email for CC recipient.
+  - `<CC_NAME>` - (Optional) The name for CC recipeint.
+  - `<SENDGRID_DYNAMIC_TEMPLATE_ID>` - Your Dynamic Template ID from SendGrid.
+  - `<YOUR_SENDGRID_API_KEY>` - Your SendGrid API Key
 
 - Workflow DTO: [On-Prem VM Resize](https://github.com/turbonomic/orchestration/blob/main/webhooks/sendgrid/sendgrid-onprem-vm-resize.json)
 - Unescaped Template: [On-Prem VM Resize](https://github.com/turbonomic/orchestration/blob/main/webhooks/sendgrid/unescaped-template-sendgrid-onprem-vm-resize.json)
