@@ -14,7 +14,7 @@ Each example has been written for a specific Action. Please note the `platform` 
 ## On-Prem VM Resize
 This Workflow DTO was written to accommodate On-Prem > VM > Resize actions. It could work for other actions as long as the action DTO has the same variables.
 
-IMAGE HERE
+<img src="https://github.com/turbonomic/orchestration/assets/30292381/a497bda4-0516-4b47-ad7c-cd46bcb37478" width="630">
 
 - Action DTO Variables
   - `$action.target.displayName`
@@ -37,6 +37,7 @@ IMAGE HERE
   - `<TO_EMAIL_ADDRESS>` - The email address of the recipient.
   - `<CC_EMAIL_ADDRESS>` - (Optional) The email for CC recipient.
   - `<CC_NAME>` - (Optional) The name for CC recipeint.
+  - `<YOUR_TURBONOMIC_URL>` - The hostname or IP address of your Turbonomic instance. Do not include http/https in name.
   - `<SENDGRID_DYNAMIC_TEMPLATE_ID>` - Your Dynamic Template ID from SendGrid.
   - `<YOUR_SENDGRID_API_KEY>` - Your SendGrid API Key
 
