@@ -4,7 +4,7 @@ In order to use Turbonomic Webhooks with SendGrid, the following prerequisites m
 - Generate your SendGrid API key
 - Create a Dynamic Template
 
-# Create a SendGrid Account
+# 1. Create a SendGrid Account
 > If you don't already have one, configure a SendGrid account. This can be done via IBM Cloud or via SendGrid. In these instructions we'll setup SendGrid via IBM Cloud and use the free tier which allows you send 3000 emails/month. 
 1. Login to IBM Cloud and navigate to: https://cloud.ibm.com/catalog/infrastructure/email-delivery 
 2. Click `Create`. 
@@ -12,7 +12,7 @@ In order to use Turbonomic Webhooks with SendGrid, the following prerequisites m
    <img src="https://github.com/turbonomic/orchestration/assets/30292381/8071821c-56d4-42a2-9253-f49ccc036c5c" width="800">
 3. From the [`Email Delivery` page](https://cloud.ibm.com/classic-gen1/emaildelivery), click the `Vendor Portal` link to login to your SendGrid account.
 
-# Generate your SendGrid API key
+# 2. Generate your SendGrid API key
 1. In the SendGrid portal, go to `Email API` > `Integration Guide` > `Web API` > `Choose`
    <img src="https://github.com/turbonomic/orchestration/assets/30292381/09ff17d3-e803-499e-986d-524c37be70ab" width="800">
 2. When asked to "Choose the language you want to use," locate `cURL` and select `Choose`
@@ -22,7 +22,7 @@ In order to use Turbonomic Webhooks with SendGrid, the following prerequisites m
 4. **Record your API key for use later on.**
 5. To verify your SendGrid API is working, follow instructions in section 4 to `Run the code`. Then click `Next: Verify Integration`
 
-# Create a Dynamic Template
+# 3. Create a Dynamic Template
 
 
 
