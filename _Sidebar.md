@@ -5,7 +5,7 @@
   
 1. [Overview](https://github.com/turbonomic/orchestration/wiki/Webhooks#overview)
 2. [Tips & Tricks](https://github.com/turbonomic/orchestration/wiki/Webhooks#tips--tricks)
-3. [Examples](https://github.com/turbonomic/orchestration/wiki/Webhooks#tips--tricks)
+3. [Examples](https://github.com/turbonomic/orchestration/wiki/Webhooks#examples)
 
 </details>
 
