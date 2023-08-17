@@ -28,11 +28,21 @@
 </details>
 
 <details open>
+<summary>SendGrid</summary>
+
+1. [SendGrid Overview](https://github.com/turbonomic/orchestration/wiki/Webhook-SendGrid-Examples)
+2. [Prerequisites](https://github.com/turbonomic/orchestration/wiki/Webhook-SendGrid-Examples#prerequisites)
+3. [Examples](https://github.com/turbonomic/orchestration/wiki/Webhook-SendGrid-Examples#examples)
+   - [On-Prem VM Resize](https://github.com/turbonomic/orchestration/wiki/Webhook-SendGrid-Examples#on-prem-vm-resize)
+
+</details>
+
+<details open>
 <summary>Telegram</summary>
 
 1. [Telegram Overview](https://github.com/turbonomic/orchestration/wiki/Webhook-Examples-Telegram)
 2. [Tips & Tricks](https://github.com/turbonomic/orchestration/wiki/Webhook-Examples-Telegram#tips--tricks)
-3. [Examples](https://github.com/turbonomic/orchestration/wiki/Webhook-Examples-Telegram#tips--tricks)
+3. [Examples](https://github.com/turbonomic/orchestration/wiki/Webhook-Examples-Telegram#examples)
    - [All Actions](https://github.com/turbonomic/orchestration/wiki/Webhook-Examples-Telegram#all-actions)
 
 </details>
