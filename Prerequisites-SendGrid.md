@@ -33,7 +33,23 @@ In order to use Turbonomic Webhooks with SendGrid, the following prerequisites m
    <img src="https://github.com/turbonomic/orchestration/assets/30292381/38dab3ac-5c21-44e7-812a-b83b03d6038b" width="250">
 5. Locate `Design Editor` and click `Select`<br>
    <img src="https://github.com/turbonomic/orchestration/assets/30292381/28bd747e-1e6e-4dd1-8d93-54a051741703" width="800">
-6. In the Dynamic Version Settings, provide a Version Name. In the `Subject` field, write: `Turbonomic: VM Resize Notification - {{displayName}}`
+6. In the Dynamic Version Settings, provide a Version Name. In the `Subject` field, write: `Turbonomic: VM Resize Notification - {{displayName}}`<br>
+   <img src="https://github.com/turbonomic/orchestration/assets/30292381/07aa0faa-b0c5-4c36-a236-e87f2ef24403" width="350">
+7. Click on the `Build` tab and click/drag the `Text` box onto the template page.<br>
+   <img src="https://github.com/turbonomic/orchestration/assets/30292381/21e9f558-bb09-4c44-953b-916fb17c4aa4" width="350">
+8. Paste the following text into the text box. This is an example template for executing [On-Prem VM Resize](https://github.com/turbonomic/orchestration/wiki/Webhook-SendGrid-Examples#on-prem-vm-resize) actions in Turbonomic. 
+
+   ```
+   Your VM, {{displayName}}, has been resized from {{currentValue}} {{valueUnits}} to {{newValue}} {{valueUnits}}. You can review its utilization here: https://{{turboUrl}}/app/index.html#/view/main/{{uuid}}/details
+
+   Details:
+     - Status: {{actionState}} via {{actionMode}} by {{userName}} at {{updateTime}}
+     - Instance: {{displayName}}
+     - Details: {{details}}
+     - Reason: {{risk_subCategory}}
+     - Commodity: {{risk_reasonCommodities}}
+   ```
+
 
 
 
