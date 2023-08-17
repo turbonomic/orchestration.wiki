@@ -36,3 +36,4 @@ Please reference the official documentation to understand how Turbonomic leverag
 These webhook examples have been built and maintained by the Turbonomic field organization. Use of these webhooks is *unsupported*.
 - [Slack](https://github.com/turbonomic/orchestration/wiki/Webhook-Examples-Slack)
 - [SendGrid](https://github.com/turbonomic/orchestration/wiki/Webhook-SendGrid-Examples)
+- [Telegram](https://github.com/turbonomic/orchestration/wiki/Webhook-Examples-Telegram)
