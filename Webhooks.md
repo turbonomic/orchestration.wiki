@@ -32,21 +32,29 @@ Please reference the official documentation to understand how Turbonomic leverag
    - Create a Policy and select your Workflow (webhook) to be used either during Action Generation, Before Execution, Action Execution, or After Execution. 
    - Consider having different webhooks for different action types and different scopes if you plan on referencing unique variables that only exist in certain Action DTOs.
 
+***
+
 # Examples
 These webhook examples have been built and maintained by the Turbonomic field organization. Use of these webhooks is *unsupported*.
 - [Slack](https://github.com/turbonomic/orchestration/wiki/Webhook-Examples-Slack)
 - [SendGrid](https://github.com/turbonomic/orchestration/wiki/Webhook-SendGrid-Examples)
 - [Telegram](https://github.com/turbonomic/orchestration/wiki/Webhook-Examples-Telegram)
 
-# Adding a Webhook
+***
+
+# Getting Started
+> A quick guide reviewing how to 
+
+## 1. Adding a Webhook
 Adding a webhook is done via the Turbonomic API. One can use Turbonomic's Swagger API interface to add the webhook.
-1. Navigate to the Swagger interface: `https://<YOUR_TURBO_URL>/swagger` or `https://<YOUR_TURBO_URL>/apidoc`
-2. Expand the `Workflows` section and locate `POST /workflows`
-3. Click `Try It Out`
-4. Paste your webhook payload in the `Body` section. See the [`Examples`](https://github.com/turbonomic/orchestration/wiki/Webhooks#examples) section to use pre-defined webhook payload examples for different platforms.
-   - For quick testing you can use [webhook.site](https://webhook.site/) to get a URL endpoint and investigate Turbonomic's action payload (the variables you can reference in your custom webhook).
-     
-   - Here's an payload example using webhook.site, you can replace <YOUR_WEBHOOKSITE_ID>.
+1. Navigate to the Swagger interface: `https://<YOUR_TURBO_URL>/swagger` or `https://<YOUR_TURBO_URL>/apidoc`<br>
+   <img src="https://github.com/turbonomic/orchestration/assets/30292381/9df61254-9eb8-47e2-af6f-3153d0d03e31" width="400">
+2. Expand the `Workflows` section and locate `POST /workflows`. Click `Try It Out`<br>
+   <img src="https://github.com/turbonomic/orchestration/assets/30292381/653b9d99-cc34-4ac4-9d82-98d7fd16038b" width="600">
+3. Paste your webhook payload in the `Body` section. See the [`Examples`](https://github.com/turbonomic/orchestration/wiki/Webhooks#examples) section to use pre-defined webhook payload examples for different platforms.
+   - For quick testing you can use [webhook.site](https://webhook.site/) to get a URL endpoint and investigate Turbonomic's action payload (the variables you can reference in your custom webhook).<br>
+     <img src="https://github.com/turbonomic/orchestration/assets/30292381/02b3e052-1b12-489a-881f-dcadee6a307a" width="700">
+   - Here's a payload example using webhook.site, you can replace <YOUR_WEBHOOKSITE_URL> with your own.
      ```
      {
          "displayName": "Action Payload To Webhook.site",
@@ -57,7 +65,7 @@ Adding a webhook is done via the Turbonomic API. One can use Turbonomic's Swagge
          },
          "type": "WEBHOOK",
          "typeSpecificDetails": {
-             "url": "https://webhook.site/<YOUR_WEBHOOKSITE_ID>",
+             "url": "<YOUR_WEBHOOKSITE_URL>",
              "method": "POST",
              "template": "$converter.toJson($action)",
              "authenticationMethod": "NONE",
@@ -66,9 +74,23 @@ Adding a webhook is done via the Turbonomic API. One can use Turbonomic's Swagge
          }
      }
      ```
-5. Click `Execute` to add the webhook to Turbo.
+     <img src="https://github.com/turbonomic/orchestration/assets/30292381/3702c36d-03c9-4df5-97e7-842ce7116904" width="600">
 
+5. Click `Execute` to add the webhook to Turbo. Verify the `200` response.<br>
+   <img src="https://github.com/turbonomic/orchestration/assets/30292381/2b661e59-783f-4c85-abef-f0a94ca3595b" width="400"> 
+6. From the `Response Body` make note of the `uuid` for your webhook. You'll use this value to test your webhook in the next section.
+   <img src="https://github.com/turbonomic/orchestration/assets/30292381/38309646-45b2-4c2d-affb-95800a1b771b" width="600">
 
-# Testing a Webhook
-
-# Attaching a Webhook to a Policy
+## 2. Testing a Webhook
+1. Now that you've created a webhook, on the Swagger API page, expand the `Workflows` section and locate `POST /workflows/{workflow_Uuid}`. Click `Try It Out`<br>
+2. In the `workflow_Uuid` box, enter the UUID of the webhook you created in the previous section.
+3. Now we need the UUID of a Turbonomic action to test the webhook. One way to do this is to use your web browser's Developer Tools and open the Action Center in Turbonomic. This will allow you see the Action API call response which contains UUIDs for Turbonomic's pending actions. 
+   1. In a new browser tab, navigate to the Turbonomic web interface.
+   2. While on this page, open your web browser's `Developer Tools` > Navigate to the `Network` section
+   3. In the Turbonomic interface, navigate to any window that shows the `Pending Actions` widget. Click the widget's `Show All` button.
+      <img src="https://github.com/turbonomic/orchestration/assets/30292381/635751ab-67de-4db5-a971-39477bbc9283" width="600">
+   4. In the `Developer Tools > Network` window, notice an `actions` API call is made. Click on it and open its `Preview` tab.
+   5. You'll see a list of actions - the same actions that are visible in the Turbonomic interface. Expand one of the actions. Record its `actionID`.
+      <img src="https://github.com/turbonomic/orchestration/assets/30292381/47a8e6e1-c7c4-4aa5-960a-8650daaff668" width="900">
+4. asdf
+## 3. Attaching a Webhook to a Policy
