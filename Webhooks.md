@@ -92,5 +92,12 @@ Adding a webhook is done via the Turbonomic API. One can use Turbonomic's Swagge
    4. In the `Developer Tools > Network` window, notice an `actions` API call is made. Click on it and open its `Preview` tab.
    5. You'll see a list of actions - the same actions that are visible in the Turbonomic interface. Expand one of the actions. Record its `actionID`.
       <img src="https://github.com/turbonomic/orchestration/assets/30292381/47a8e6e1-c7c4-4aa5-960a-8650daaff668" width="900">
-4. asdf
+4. Back on the Swagger page, in the `body` section, replace <YOUR_ACTION_ID> with the `actionID` you recorded above. Click Execute.
+   ```
+   {
+     "operation": "TEST",
+     "actionId": <YOUR_ACTION_ID>
+   }
+   ```
+5. 
 ## 3. Attaching a Webhook to a Policy
