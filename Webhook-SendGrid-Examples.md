@@ -1,5 +1,7 @@
 # Prerequisites
-- If you don't already have one, configure a SendGrid account via IBM Cloud and create a Dynamic Template that is configured to accept Turbonomic variables. Follow these instructions here to setup a SendGrid account configure a Dynamic Template. 
+- A SendGrid account
+- A `Dynamic Template` that is configured to accept Turbonomic variables. 
+- Follow these [instructions](https://github.com/turbonomic/orchestration/wiki/Prerequisites-SendGrid) to setup a SendGrid account and configure a Dynamic Template.
 
 # Examples
 For each example, the following details will be shared:
