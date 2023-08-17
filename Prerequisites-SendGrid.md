@@ -38,7 +38,6 @@ In order to use Turbonomic Webhooks with SendGrid, the following prerequisites m
 7. Click on the `Build` tab and click/drag the `Text` box onto the template page.<br>
    <img src="https://github.com/turbonomic/orchestration/assets/30292381/21e9f558-bb09-4c44-953b-916fb17c4aa4" width="350">
 8. Paste the following text into the text box. This is an example template for executing [On-Prem VM Resize](https://github.com/turbonomic/orchestration/wiki/Webhook-SendGrid-Examples#on-prem-vm-resize) actions in Turbonomic. 
-
    ```
    Your VM, {{displayName}}, has been resized from {{currentValue}} {{valueUnits}} to {{newValue}} {{valueUnits}}. You can review its utilization here: https://{{turboUrl}}/app/index.html#/view/main/{{uuid}}/details
 
@@ -49,9 +48,13 @@ In order to use Turbonomic Webhooks with SendGrid, the following prerequisites m
      - Reason: {{risk_subCategory}}
      - Commodity: {{risk_reasonCommodities}}
    ```
-
-
-
+   <img src="https://github.com/turbonomic/orchestration/assets/30292381/82036216-ab45-48c2-9568-b64a1a7eab9d" width="800"><br>
+9. At the top, click `Save`. And click back arrow at the top to return to the `Dynamic Templates` page.
+10. Expand the template, and make note of the Template ID. You will use this Template ID in the Turbonomic Webhook wherever you see the variable `<SENDGRID_DYNAMIC_TEMPLATE_ID>`<br>
+    <img src="https://github.com/turbonomic/orchestration/assets/30292381/642ad4ab-7be0-42d3-841b-07987006aaf7" width="800">
+11. Lastly, to complete the SendGrid setup, navigate to `Settings` > `Sender Authentication` > Click the `Verify a Single Sender` button. This will verify ownership of a single email address to use as a sender in the Turbonomic webhook wherever you see the variable `<FROM_EMAIL_ADDRESS>`<br>
+    <img src="https://github.com/turbonomic/orchestration/assets/30292381/208cd029-40ff-4dee-b056-6fe4148cc00e" width="400">
+12. You can now test the example by adding the [`On-Prem VM Resize`](https://github.com/turbonomic/orchestration/wiki/Webhook-SendGrid-Examples#examples) action webhook to Turbonomic. 
 
 
 
