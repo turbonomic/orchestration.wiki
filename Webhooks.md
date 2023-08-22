@@ -75,22 +75,23 @@ Adding a webhook is done via the Turbonomic API. One can use Turbonomic's Swagge
      }
      ```
      <img src="https://github.com/turbonomic/orchestration/assets/30292381/3702c36d-03c9-4df5-97e7-842ce7116904" width="600">
-
 5. Click `Execute` to add the webhook to Turbo. Verify the `200` response.<br>
    <img src="https://github.com/turbonomic/orchestration/assets/30292381/2b661e59-783f-4c85-abef-f0a94ca3595b" width="400"> 
-6. From the `Response Body` make note of the `uuid` for your webhook. You'll use this value to test your webhook in the next section.
+6. From the `Response Body` make note of the `uuid` for your webhook. You'll use this value to test your webhook in the next section.<br>
    <img src="https://github.com/turbonomic/orchestration/assets/30292381/38309646-45b2-4c2d-affb-95800a1b771b" width="600">
 
 ## 2. Testing a Webhook
 1. Now that you've created a webhook, on the Swagger API page, expand the `Workflows` section and locate `POST /workflows/{workflow_Uuid}`. Click `Try It Out`<br>
-2. In the `workflow_Uuid` box, enter the UUID of the webhook you created in the previous section.
+   <img src="https://github.com/turbonomic/orchestration/assets/30292381/e88f6ceb-b74e-46eb-bd3e-34c0ce6c28f0" width="600"> 
+2. In the `workflow_Uuid` box, enter the UUID of the webhook you created in the previous section.<br>
+   <img src="https://github.com/turbonomic/orchestration/assets/30292381/c47fae94-c77f-44b3-941b-dab58d642c81" width="400">
 3. Now we need the UUID of a Turbonomic action to test the webhook. One way to do this is to use your web browser's Developer Tools and open the Action Center in Turbonomic. This will allow you see the Action API call response which contains UUIDs for Turbonomic's pending actions. 
    1. In a new browser tab, navigate to the Turbonomic web interface.
    2. While on this page, open your web browser's `Developer Tools` > Navigate to the `Network` section
-   3. In the Turbonomic interface, navigate to any window that shows the `Pending Actions` widget. Click the widget's `Show All` button.
+   3. In the Turbonomic interface, navigate to any window that shows the `Pending Actions` widget. Click the widget's `Show All` button.<br>
       <img src="https://github.com/turbonomic/orchestration/assets/30292381/635751ab-67de-4db5-a971-39477bbc9283" width="600">
    4. In the `Developer Tools > Network` window, notice an `actions` API call is made. Click on it and open its `Preview` tab.
-   5. You'll see a list of actions - the same actions that are visible in the Turbonomic interface. Expand one of the actions. Record its `actionID`.
+   5. You'll see a list of actions - the same actions that are visible in the Turbonomic interface. Expand one of the actions. Record its `actionID`.<br>
       <img src="https://github.com/turbonomic/orchestration/assets/30292381/47a8e6e1-c7c4-4aa5-960a-8650daaff668" width="900">
 4. Back on the Swagger page, in the `body` section, replace <YOUR_ACTION_ID> with the `actionID` you recorded above. Click Execute.
    ```
@@ -99,5 +100,6 @@ Adding a webhook is done via the Turbonomic API. One can use Turbonomic's Swagge
      "actionId": <YOUR_ACTION_ID>
    }
    ```
+   <img src="https://github.com/turbonomic/orchestration/assets/30292381/af950daf-7ed8-4257-a529-d2d8c2577498" width="475">
 5. 
 ## 3. Attaching a Webhook to a Policy
