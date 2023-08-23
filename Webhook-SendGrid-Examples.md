@@ -34,11 +34,12 @@ This Workflow DTO was written to accommodate On-Prem > VM > Resize actions. It c
 
 - User Variables:
   - `<FROM_EMAIL_ADDRESS>` - The sender of the email (Be sure to setup `Sender Authentication` in your SendGrid account.)
+  - `<FROM_NAME>` - (Optional) The display name of the sender
   - `<REPLY_TO_EMAIL_ADDRESS>` - The email address the recipient will see when replying to the email.
-  - `<REPLY_TO_NAME>` - The name the recipient will see when replying to the email.
+  - `<REPLY_TO_NAME>` - (Optional) The display name the recipient will see when replying to the email.
   - `<TO_EMAIL_ADDRESS>` - The email address of the recipient.
   - `<CC_EMAIL_ADDRESS>` - (Optional) The email address of CC recipient.
-  - `<CC_NAME>` - (Optional) The name of CC recipeint.
+  - `<CC_NAME>` - (Optional) The display name of CC recipeint.
   - `<YOUR_TURBONOMIC_URL>` - The hostname or IP address of your Turbonomic instance. Do not include http/https in name.
   - `<SENDGRID_DYNAMIC_TEMPLATE_ID>` - Your Dynamic Template ID from SendGrid.
   - `<YOUR_SENDGRID_API_KEY>` - Your SendGrid API Key
