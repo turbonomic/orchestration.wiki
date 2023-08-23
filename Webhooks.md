@@ -46,7 +46,7 @@ These webhook examples have been built and maintained by the Turbonomic field or
 # Getting Started
 > A quick guide on how to setup and implement your first webhook.
 
-## 1. Enable the Webhook Mediation Probe
+## 1. Enabling the Webhook Mediation Probe
 Make sure the `mediation-webhook` pod is running on your Turbonomic deployment.
 1. Modify your deployment. Follow the `OVA Deployment` instructions or `Kubernetes Deployment` instructions based on your deployment type.
    - **OVA Deployment:**
