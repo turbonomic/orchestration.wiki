@@ -1,9 +1,10 @@
 # Overview
-- Tips & Tricks for implementing webhooks
-- Repository of webhook examples for a variety of different platforms 
+1. [Tips & Tricks](https://github.com/turbonomic/orchestration/wiki/Webhooks#tips--tricks) - Important considerations when implementing webhooks
+2. [Examples](https://github.com/turbonomic/orchestration/wiki/Webhooks#examples) - A repository of webhook examples for a variety of different platforms 
+3. [Getting Started](https://github.com/turbonomic/orchestration/wiki/Webhooks#getting-started) - A quick guide on how to setup and implement your first webhook.
 
 ## Official Documentation
-Please reference the official documentation to understand how Turbonomic leverages webhooks: 
+Please reference the official documentation to understand how Turbonomic's webhook functionality works: 
 - https://www.ibm.com/docs/en/tarm/latest?topic=policies-webhooks
 - https://www.ibm.com/docs/en/tarm/latest?topic=policies-action-orchestration#orchestration_policy_1
 
@@ -43,7 +44,7 @@ These webhook examples have been built and maintained by the Turbonomic field or
 ***
 
 # Getting Started
-> A quick guide reviewing how to 
+> A quick guide on how to setup and implement your first webhook.
 
 ## 1. Adding a Webhook
 Adding a webhook is done via the Turbonomic API. One can use Turbonomic's Swagger API interface to add the webhook.
