@@ -9,7 +9,7 @@
 4. [Getting Started](https://github.com/turbonomic/orchestration/wiki/Webhooks#getting-started)
    1. [Enabling the Webhook Mediation Probe](https://github.com/turbonomic/orchestration/wiki/Webhooks#1-enabling-the-webhook-mediation-probe)
    2. [Adding a Webhook](https://github.com/turbonomic/orchestration/wiki/Webhooks#2-adding-a-webhook)
-   3. [esting a Webhook](https://github.com/turbonomic/orchestration/wiki/Webhooks#3-testing-a-webhook)
+   3. [Testing a Webhook](https://github.com/turbonomic/orchestration/wiki/Webhooks#3-testing-a-webhook)
    4. [Attaching a Webhook to a Policy](https://github.com/turbonomic/orchestration/wiki/Webhooks#4-attaching-a-webhook-to-a-policy)
 
 </details>
