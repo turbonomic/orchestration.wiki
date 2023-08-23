@@ -109,7 +109,7 @@ Adding a webhook is done via the Turbonomic API. We'll use Turbonomic's Swagger 
    <img src="https://github.com/turbonomic/orchestration/assets/30292381/38309646-45b2-4c2d-affb-95800a1b771b" width="600">
 
 ## 3. Testing a Webhook
-You can use Turbonomic's Swagger API page to test your webhook before implementing it on real action execution.
+You can use Turbonomic's Swagger API page (`https://<YOUR_TURBO_URL>/swagger`) to test your webhook before implementing it on real action execution.
 1. Now that you've created a webhook, on the Swagger API page, expand the `Workflows` section and locate `POST /workflows/{workflow_Uuid}`. Click `Try It Out`<br>
    <img src="https://github.com/turbonomic/orchestration/assets/30292381/e88f6ceb-b74e-46eb-bd3e-34c0ce6c28f0" width="600"> 
 2. In the `workflow_Uuid` box, enter the UUID of the webhook you created in the previous section.<br>
