@@ -103,9 +103,9 @@ Adding a webhook is done via the Turbonomic API. We'll use Turbonomic's Swagger 
      }
      ```
      <img src="https://github.com/turbonomic/orchestration/assets/30292381/3702c36d-03c9-4df5-97e7-842ce7116904" width="600">
-5. Click `Execute` to add the webhook to Turbo. Verify the `200` response.<br>
-   <img src="https://github.com/turbonomic/orchestration/assets/30292381/2b661e59-783f-4c85-abef-f0a94ca3595b" width="400"> 
-6. From the `Response Body` make note of the `uuid` for your webhook. You'll use this value to test your webhook in the next section.<br>
+4. Click `Execute` to add the webhook to Turbo. Verify the `200` response.<br>
+   <img src="https://github.com/turbonomic/orchestration/assets/30292381/2b661e59-783f-4c85-abef-f0a94ca3595b" width="600"> 
+5. From the `Response Body` make note of the `uuid` for your webhook. You'll use this value to test your webhook in the next section.<br>
    <img src="https://github.com/turbonomic/orchestration/assets/30292381/38309646-45b2-4c2d-affb-95800a1b771b" width="600">
 
 ## 3. Testing a Webhook
