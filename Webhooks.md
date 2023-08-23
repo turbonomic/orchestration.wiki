@@ -46,8 +46,35 @@ These webhook examples have been built and maintained by the Turbonomic field or
 # Getting Started
 > A quick guide on how to setup and implement your first webhook.
 
-## 1. Adding a Webhook
-Adding a webhook is done via the Turbonomic API. One can use Turbonomic's Swagger API interface to add the webhook.
+## 1. Enable the Webhook Mediation Probe
+Make sure the `mediation-webhook` pod is running on your Turbonomic deployment.
+1. Modify your deployment. Follow the `OVA Deployment` instructions or `Kubernetes Deployment` instructions based on your deployment type.
+   - **OVA Deployment:**
+     1. SSH into your Turbonomic instance
+     2. Edit the CR file:<br>
+        `vi /opt/turbonomic/kubernetes/operator/deploy/crds/charts_v1alpha1_xl_cr.yaml`
+     3. Add the following line to your existing `spec` section:
+        ```
+          webhook:
+            enabled: true
+        ```
+     4. Save and exit the file
+     5. Apply the change:<br>
+        `kubectl apply -f /opt/turbonomic/kubernetes/operator/deploy/crds/charts_v1alpha1_xl_cr.yaml`
+   - **Kubernetes Deployment:**
+     1. Edit your running deployment:<br>
+        `kubectl edit Xl`
+     2. Add the following line to your existing `spec` section:
+        ```
+          webhook:
+            enabled: true
+        ```
+     3. Save and exit the file.
+2. Verify the mediation-webhook pod is running and ready:<br>
+   `kubectl get pods | grep webhook`
+
+## 2. Adding a Webhook
+Adding a webhook is done via the Turbonomic API. We'll use Turbonomic's Swagger API interface to add the webhook.
 1. Navigate to the Swagger interface: `https://<YOUR_TURBO_URL>/swagger` or `https://<YOUR_TURBO_URL>/apidoc`<br>
    <img src="https://github.com/turbonomic/orchestration/assets/30292381/9df61254-9eb8-47e2-af6f-3153d0d03e31" width="400">
 2. Expand the `Workflows` section and locate `POST /workflows`. Click `Try It Out`<br>
@@ -81,7 +108,8 @@ Adding a webhook is done via the Turbonomic API. One can use Turbonomic's Swagge
 6. From the `Response Body` make note of the `uuid` for your webhook. You'll use this value to test your webhook in the next section.<br>
    <img src="https://github.com/turbonomic/orchestration/assets/30292381/38309646-45b2-4c2d-affb-95800a1b771b" width="600">
 
-## 2. Testing a Webhook
+## 3. Testing a Webhook
+You can use Turbonomic's Swagger API page to test your webhook before implementing it on real action execution.
 1. Now that you've created a webhook, on the Swagger API page, expand the `Workflows` section and locate `POST /workflows/{workflow_Uuid}`. Click `Try It Out`<br>
    <img src="https://github.com/turbonomic/orchestration/assets/30292381/e88f6ceb-b74e-46eb-bd3e-34c0ce6c28f0" width="600"> 
 2. In the `workflow_Uuid` box, enter the UUID of the webhook you created in the previous section.<br>
@@ -113,4 +141,5 @@ Adding a webhook is done via the Turbonomic API. One can use Turbonomic's Swagge
 6. Your webhook has been successfully triggered! If you were using the [webhook.site](https://webhook.site/) webhook as an example, you can see Turbonomic successfully sent the action payload and it was received. You can now see all the action details that can be referenced in your custom webhook integration.<br>
    <img src="https://github.com/turbonomic/orchestration/assets/30292381/f9b2feb7-4373-4d1e-87d8-1d77f83871dd" width="700">
 
-## 3. Attaching a Webhook to a Policy
+## 4. Attaching a Webhook to a Policy
+Now that you've created a webhook and verified it executes properly, create an Automation Policy and attach your webhook to it.
