@@ -24,4 +24,4 @@ This Workflow DTO was written to accommodate all actions. To be sure, you can co
   - Add your Bot API Token where it says `<YOUR_BOT_API_TOKEN>`
   - Add your Chat ID where it says `<YOUR_CHAT_ID>`
 
-- Workflow DTO: All Actions (LINK TO MAIN BRANCH JSON)
+- Workflow DTO: [All Actions](https://github.com/turbonomic/orchestration/blob/main/webhooks/telegram/telegram-action_details.json)
