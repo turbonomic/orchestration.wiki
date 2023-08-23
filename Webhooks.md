@@ -14,7 +14,7 @@ Please reference the official documentation to understand how Turbonomic's webho
 1. Identify what platform you’d like Turbo’s webhook to integrate with. Some questions to think about:
    - Does this platform have an API you can make HTTP requests to? If "no", then Turbo cannot integrate its webhook functionality with that platform.
    - In what format does this platform need to receive information?
-   - What kind of authentication do you need? Do you need to use custom headers? Helpful examples can be found here: Webhook API Samples (Link TBD)
+   - What kind of authentication do you need? Do you need to use custom headers?
 2. Before integrating with Turbo, test the platform’s API calls using tools like [Postman](https://www.postman.com/downloads/) or [Advanced Rest Client (ARC)](https://install.advancedrestclient.com/home)
    - Can you successfully make API calls to the platform?
 3. Begin testing with Turbo
