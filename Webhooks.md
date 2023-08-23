@@ -44,7 +44,7 @@ These webhook examples have been built and maintained by the Turbonomic field or
 ***
 
 # Getting Started
-> A quick guide on how to setup and implement your first webhook.
+A quick guide on how to setup and implement your first webhook.
 
 ## 1. Enabling the Webhook Mediation Probe
 Make sure the `mediation-webhook` pod is running on your Turbonomic deployment.
