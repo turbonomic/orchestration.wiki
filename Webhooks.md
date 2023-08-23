@@ -70,7 +70,7 @@ Make sure the `mediation-webhook` pod is running on your Turbonomic deployment.
             enabled: true
         ```
      3. Save and exit the file.
-2. Verify the mediation-webhook pod is running and ready:<br>
+2. Verify the `mediation-webhook` pod is running and ready:<br>
    `kubectl get pods | grep webhook`
 
 ## 2. Adding a Webhook
