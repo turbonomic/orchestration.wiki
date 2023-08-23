@@ -108,6 +108,7 @@ Adding a webhook is done via the Turbonomic API. One can use Turbonomic's Swagge
      "details": "The call to webhook endpoint was successful."
    }
    ```
+   <img src="https://github.com/turbonomic/orchestration/assets/30292381/230f6519-c75a-46cc-87af-c61b5427b904" width="475">
 6. Your webhook has been successfully triggered! If you were using the [webhook.site](https://webhook.site/) webhook as an example, you can see Turbonomic successfully sent the action payload and it was received. You can now see all the action details that can be referenced in your custom webhook integration.<br>
    <img src="https://github.com/turbonomic/orchestration/assets/30292381/f9b2feb7-4373-4d1e-87d8-1d77f83871dd" width="700">
 
