@@ -54,7 +54,7 @@ Adding a webhook is done via the Turbonomic API. One can use Turbonomic's Swagge
 3. Paste your webhook payload in the `Body` section. See the [`Examples`](https://github.com/turbonomic/orchestration/wiki/Webhooks#examples) section to use pre-defined webhook payload examples for different platforms.
    - For quick testing you can use [webhook.site](https://webhook.site/) to get a URL endpoint and investigate Turbonomic's action payload (the variables you can reference in your custom webhook).<br>
      <img src="https://github.com/turbonomic/orchestration/assets/30292381/02b3e052-1b12-489a-881f-dcadee6a307a" width="700">
-   - Here's a payload example using webhook.site, you can replace <YOUR_WEBHOOKSITE_URL> with your own.
+   - Here's a payload example using [webhook.site](https://webhook.site/), you can replace <YOUR_WEBHOOKSITE_URL> with your own.
      ```
      {
          "displayName": "Action Payload To Webhook.site",
@@ -100,6 +100,15 @@ Adding a webhook is done via the Turbonomic API. One can use Turbonomic's Swagge
      "actionId": <YOUR_ACTION_ID>
    }
    ```
-   <img src="https://github.com/turbonomic/orchestration/assets/30292381/af950daf-7ed8-4257-a529-d2d8c2577498" width="475">
-5. 
+   <img src="https://github.com/turbonomic/orchestration/assets/30292381/05d585f5-8a60-4984-8e62-b67c363441f8" width="475">
+5. Scroll down to the `Response Body` section and verify you received the following response:
+   ```
+   {
+     "succeeded": true,
+     "details": "The call to webhook endpoint was successful."
+   }
+   ```
+6. Your webhook has been successfully triggered! If you were using the [webhook.site](https://webhook.site/) webhook as an example, you can see Turbonomic successfully sent the action payload and it was received. You can now see all the action details that can be referenced in your custom webhook integration.<br>
+   <img src="https://github.com/turbonomic/orchestration/assets/30292381/f9b2feb7-4373-4d1e-87d8-1d77f83871dd" width="700">
+
 ## 3. Attaching a Webhook to a Policy
