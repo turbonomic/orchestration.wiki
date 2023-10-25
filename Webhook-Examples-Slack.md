@@ -105,7 +105,7 @@ This Workflow DTO was written to accommodate `On-Prem` > `VM` > `Resize` actions
 ## On-Prem Host Start & Suspend
 This Workflow DTO was written to accommodate `On-Prem` > `Host` > `Start|Suspend` actions. It could work for other actions as long as the action DTO has the same variables.
 
-<img src="https://github.com/turbonomic/orchestration/assets/30292381/72ea50f2-3b00-40d3-b472-568767b1b626 width="630">
+<img src="https://github.com/turbonomic/orchestration/assets/30292381/72ea50f2-3b00-40d3-b472-568767b1b626" width="630">
 
 - Action DTO Variables
   - `$action.target.className`
