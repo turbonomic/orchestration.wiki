@@ -197,7 +197,7 @@ This Workflow DTO was written to accommodate `Container` > `VM/Node` > `Provisio
 
 - Action DTO Variables
   - `$action.target.className`
-  - `$action.actionType`
+  - `$action.actionType`  (using IF/ELSE statement to evaluate if action is SUSPEND or not)
   - `$action.actionState` (using IF/ELSEIF/ELSE statement to evaluate if action is SUCCEEDED, READY, IN_PROGRESS, FAILED)
   - `$action.actionMode`
   - `$action.userName`
