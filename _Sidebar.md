@@ -24,6 +24,7 @@
    - [On-Prem VM Move](https://github.com/turbonomic/orchestration/wiki/Webhook-Examples-Slack#on-prem-vm-move)
    - [On-Prem VM Resize](https://github.com/turbonomic/orchestration/wiki/Webhook-Examples-Slack#on-prem-vm-resize)
    - [On-Prem VM Resize with Tags](https://github.com/turbonomic/orchestration/wiki/Webhook-Examples-Slack#on-prem-vm-resize-with-tags)
+   - [On-Prem Host Start & Suspend](https://github.com/turbonomic/orchestration/wiki/Webhook-Examples-Slack#on-prem-host-start--suspend)
    - [Container Workload Controller Resize](https://github.com/turbonomic/orchestration/wiki/Webhook-Examples-Slack#container-workload-controller-resize)
    - [Container Pod Move](https://github.com/turbonomic/orchestration/wiki/Webhook-Examples-Slack#container-pod-move)
    - [Container VM Provision & Suspend](https://github.com/turbonomic/orchestration/wiki/Webhook-Examples-Slack#container-vm-provision--suspend)
