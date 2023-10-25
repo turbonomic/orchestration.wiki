@@ -102,8 +102,35 @@ This Workflow DTO was written to accommodate `On-Prem` > `VM` > `Resize` actions
 
 - Slack Block Builder JSON: [On-Prem VM Resize with Tags](https://github.com/turbonomic/orchestration/blob/main/webhooks/slack/block-kit-builder-onprem-vm-resize-with-tags.json)
 
+## On-Prem Host Start & Suspend
+This Workflow DTO was written to accommodate `On-Prem` > `Host` > `Start|Suspend` actions. It could work for other actions as long as the action DTO has the same variables.
+
+<img src="https://github.com/turbonomic/orchestration/assets/30292381/72ea50f2-3b00-40d3-b472-568767b1b626 width="630">
+
+- Action DTO Variables
+  - `$action.target.className`
+  - `$action.actionType`  (using IF/ELSE statement to evaluate if action is SUSPEND or not)
+  - `$action.actionState` (using IF/ELSEIF/ELSE statement to evaluate if action is SUCCEEDED, READY, IN_PROGRESS, FAILED)
+  - `$action.actionMode`
+  - `$action.userName`
+  - `$!action.updateTime`
+  - `$action.target.displayName`
+  - `$action.details`
+  - `$action.target.connectedEntities[0].displayName`
+  - `$action.risk.subCategory`
+  - `$action.risk.description`
+  - `$action.target.uuid`
+
+- User Variables:
+  - Add your Slack Webhook URL where it says `<YOUR SLACK WEBHOOK URL>`
+  - Add your Turbo URL where it says `<YOUR_TURBO_URL>`
+
+- Workflow DTO: 
+
+- Slack Block Builder JSON: 
+
 ## Container Workload Controller Resize
-This Workflow DTO was written to accommodate container resize actions - including compoundActions when more than one resource is being changed in a single action. It could work for other actions as long as the action DTO has the same variables.
+This Workflow DTO was written to accommodate `Container` > `Workload Controller` > `Resize` actions - including compoundActions when more than one resource is being changed in a single action. It could work for other actions as long as the action DTO has the same variables.
 
 <img src="https://github.com/turbonomic/orchestration/assets/30292381/6cfd81b4-be7c-44c4-811a-7b754eb7f3f0" width="630">
 
@@ -136,7 +163,7 @@ This Workflow DTO was written to accommodate container resize actions - includin
 - Slack Block Builder JSON: [Container Workload Controller Resize](https://github.com/turbonomic/orchestration/blob/main/webhooks/slack/block-kit-builder-container-workloadcontroller-resize.json)
 
 ## Container Pod Move
-This Workflow DTO was written to accommodate container pod move actions. It could work for other actions as long as the action DTO has the same variables.
+This Workflow DTO was written to accommodate `Container` > `Pod` > `Move` actions. It could work for other actions as long as the action DTO has the same variables.
 
 <img src="https://github.com/turbonomic/orchestration/assets/30292381/98c5ab8c-a661-4def-b398-0533377067c0" width="630">
 
@@ -164,7 +191,7 @@ This Workflow DTO was written to accommodate container pod move actions. It coul
 - Slack Block Builder JSON: [Container Pod Move](https://github.com/turbonomic/orchestration/blob/main/webhooks/slack/block-kit-builder-container-pod-move.json)
 
 ## Container VM Provision & Suspend
-This Workflow DTO was written to accommodate VM/node provision and suspend actions. It could work for other actions as long as the action DTO has the same variables.
+This Workflow DTO was written to accommodate `Container` > `VM/Node` > `Provision|Suspend` actions. It could work for other actions as long as the action DTO has the same variables.
 
 <img src="https://github.com/turbonomic/orchestration/assets/30292381/237f1b1b-f1e6-4841-9d5e-b9a9ce9b0847" width="630">
 
@@ -191,7 +218,7 @@ This Workflow DTO was written to accommodate VM/node provision and suspend actio
 - Slack Block Builder JSON: [Container VM Provision & Suspend](https://github.com/turbonomic/orchestration/blob/main/webhooks/slack/block-kit-builder-conatiner-vm-provision_suspend.json)
 
 ## Cloud VM & Volume Scale
-This Workflow DTO was written to accommodate cloud VM and cloud volume scale actions. It could work for other actions as long as the action DTO has the same variables.
+This Workflow DTO was written to accommodate `Cloud` > `VM|Volume` > `Scale` actions. It could work for other actions as long as the action DTO has the same variables.
 
 <img src="https://github.com/turbonomic/orchestration/assets/30292381/7282ffc2-7820-4a1a-af4b-f0a2e0eb1a49" width="630">
 
@@ -220,7 +247,7 @@ This Workflow DTO was written to accommodate cloud VM and cloud volume scale act
 - Slack Block Builder JSON: [Cloud VM & Volume Scale](https://github.com/turbonomic/orchestration/blob/main/webhooks/slack/block-kit-builder-cloud-vm_volume-scale.json)
 
 ## Cloud Volume Delete
-This Workflow DTO was written to accommodate cloud volume delete actions. It could work for other actions as long as the action DTO has the same variables.
+This Workflow DTO was written to accommodate `Cloud` > `Volume` > `Delete` actions. It could work for other actions as long as the action DTO has the same variables.
 
 <img src="https://github.com/turbonomic/orchestration/assets/30292381/c2dfb036-03f8-45bb-a3b4-bba270451148" width="630">
 
