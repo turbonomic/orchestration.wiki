@@ -125,7 +125,7 @@ This Workflow DTO was written to accommodate `On-Prem` > `Host` > `Start|Suspend
   - Add your Slack Webhook URL where it says `<YOUR SLACK WEBHOOK URL>`
   - Add your Turbo URL where it says `<YOUR_TURBO_URL>`
 
-- Workflow DTO: [On-Prem Host Start & Suspend](https://github.com/turbonomic/orchestration/blob/main/webhooks/slack/slack-onprem-host-start-suspend.json)
+- Workflow DTO: [On-Prem Host Start & Suspend](https://github.com/turbonomic/orchestration/blob/main/webhooks/slack/slack-onprem-host-start_suspend.json)
 
 - Slack Block Builder JSON: [On-Prem Host Start & Suspend](https://github.com/turbonomic/orchestration/blob/main/webhooks/slack/block-kit-builder-onprem-host-start_suspend.json)
 
@@ -213,7 +213,7 @@ This Workflow DTO was written to accommodate `Container` > `VM/Node` > `Provisio
   - Add your Slack Webhook URL where it says `<YOUR SLACK WEBHOOK URL>`
   - Add your Turbo URL where it says `<YOUR_TURBO_URL>`
 
-- Workflow DTO: [Container VM Provision & Suspend](https://github.com/turbonomic/orchestration/blob/main/webhooks/slack/slack-container-vm-provision-suspend.json)
+- Workflow DTO: [Container VM Provision & Suspend](https://github.com/turbonomic/orchestration/blob/main/webhooks/slack/slack-container-vm-provision_suspend.json)
 
 - Slack Block Builder JSON: [Container VM Provision & Suspend](https://github.com/turbonomic/orchestration/blob/main/webhooks/slack/block-kit-builder-conatiner-vm-provision_suspend.json)
 
