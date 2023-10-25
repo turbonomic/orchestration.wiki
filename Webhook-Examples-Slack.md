@@ -125,9 +125,9 @@ This Workflow DTO was written to accommodate `On-Prem` > `Host` > `Start|Suspend
   - Add your Slack Webhook URL where it says `<YOUR SLACK WEBHOOK URL>`
   - Add your Turbo URL where it says `<YOUR_TURBO_URL>`
 
-- Workflow DTO: 
+- Workflow DTO: [On-Prem Host Start & Suspend](https://github.com/turbonomic/orchestration/blob/main/webhooks/slack/slack-onprem-host-start-suspend.json)
 
-- Slack Block Builder JSON: 
+- Slack Block Builder JSON: [On-Prem Host Start & Suspend](https://github.com/turbonomic/orchestration/blob/main/webhooks/slack/block-kit-builder-onprem-host-start_suspend.json)
 
 ## Container Workload Controller Resize
 This Workflow DTO was written to accommodate `Container` > `Workload Controller` > `Resize` actions - including compoundActions when more than one resource is being changed in a single action. It could work for other actions as long as the action DTO has the same variables.
