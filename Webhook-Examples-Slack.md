@@ -129,6 +129,33 @@ This Workflow DTO was written to accommodate `On-Prem` > `Host` > `Start|Suspend
 
 - Slack Block Builder JSON: [On-Prem Host Start & Suspend](https://github.com/turbonomic/orchestration/blob/main/webhooks/slack/block-kit-builder-onprem-host-start_suspend.json)
 
+## On-Prem Storage Unattached Files Delete
+This Workflow DTO was written to accommodate `On-Prem` > `Storage` > `Delete Unattached Files` actions. It could work for other actions as long as the action DTO has the same variables.
+
+<img src="https://github.com/turbonomic/orchestration/assets/30292381/2049b83d-9d27-4821-93d0-5d7a58f6ad00" width="630">
+
+- Action DTO Variables
+  - `$action.target.className`
+  - `$action.actionType`  (using IF/ELSE statement to evaluate if action is SUSPEND or not)
+  - `$action.actionState` (using IF/ELSEIF/ELSE statement to evaluate if action is SUCCEEDED, READY, IN_PROGRESS, FAILED)
+  - `$action.actionMode`
+  - `$action.userName`
+  - `$!action.updateTime`
+  - `$action.target.displayName`
+  - `$action.virtualDisks[0].displayName`
+  - `$action.details`
+  - `$action.risk.subCategory`
+  - `$action.risk.description`
+  - `$action.target.uuid`
+
+- User Variables:
+  - Add your Slack Webhook URL where it says `<YOUR SLACK WEBHOOK URL>`
+  - Add your Turbo URL where it says `<YOUR_TURBO_URL>`
+
+- Workflow DTO: [On-Prem Storage Unattached Files Delete](https://github.com/turbonomic/orchestration/blob/main/webhooks/slack/slack-onprem-storage_unattached_files-delete.json)
+
+- Slack Block Builder JSON: [On-Prem Storage Unattached Files Delete](https://github.com/turbonomic/orchestration/blob/main/webhooks/slack/block-kit-builder-onprem-storage_unattached_files-delete.json)
+
 ## Container Workload Controller Resize
 This Workflow DTO was written to accommodate `Container` > `Workload Controller` > `Resize` actions - including compoundActions when more than one resource is being changed in a single action. It could work for other actions as long as the action DTO has the same variables.
 
