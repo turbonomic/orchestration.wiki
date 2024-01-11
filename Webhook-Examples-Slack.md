@@ -19,8 +19,8 @@ For each example, the following details will be shared:
 
 Each example has been written for a specific Action. Please note the `platform` (On-Prem, Cloud, Container, etc), `entity` (VM, DB, Workload Controller, etc), and `action` (Move, Resize, etc) when implementing the webhooks. Webhooks may fail if implemented on the incorrect platform, entity, or action as certain Action DTO variables only exist for specific types of actions. 
 
-## On-Prem VM Move
-This Workflow DTO was written to accommodate `On-Prem` > `VM` > `Move` actions. It could work for other actions as long as the action DTO has the same variables.
+## On-Prem VM Host & Storage Move
+This Workflow DTO was written to accommodate `On-Prem` > `VM` > `Host|Storage Move` actions. It could work for other actions as long as the action DTO has the same variables.
 
 ![image](https://github.com/turbonomic/orchestration/assets/30292381/68408a81-3d0c-4e81-adc1-14e2cc6f0b45)
 
