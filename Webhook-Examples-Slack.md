@@ -169,8 +169,8 @@ This Workflow DTO was written to accommodate `Container` > `Workload Controller`
   - `$action.userName`
   - `$action.updateTime`
   - `$action.target.displayName`
-  - `$action.target.aspects.containerPlatformContextAspect.namespace`
-  - `$action.target.aspects.containerPlatformContextAspect.containerPlatformCluster`
+  - `$action.target.aspects.containerPlatformContextAspect.namespaceEntity.displayName`
+  - `$action.target.aspects.containerPlatformContextAspect.containerClusterEntity.displayName`
   - `$action.details`
   - `$action.risk.description`
   - `$action.risk.subCategory`
